@@ -55,3 +55,11 @@ Whether you’re a hobbyist like Sarah, who creates stunning wall art, or a teac
 
 Ready to unleash your creativity? Visit **String Art Generator** now and transform your images into stunning string art patterns with our **best string art generator online free**. Upload your photo, customize with 288 pins, 4000 lines, and a line weight of 20, and download your pattern in minutes. Whether you’re crafting a gift, decorating your home, or teaching a class, our **string art generator** makes it easy and fun. Click [String Art Generator](https://stringartgenerator.cc) to start creating your string art masterpiece today!
 
+## Friends link
+- [Tap Bio](https://tap.bio/@string-art-generator)
+- [bento](https://bento.me/string-art-generator)
+- [Startup Fame](https://startupfa.me/stringartgenerator)
+- [folllio](https://folll.io/stringartgenerator)
+- [linktree](https://linktr.ee/stringartgenerator)
+- [Twitch](https://www.twitch.tv/stringartgenerator/about)
+- [Onee](https://onee.page/stringartgenerator)
